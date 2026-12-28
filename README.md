@@ -137,6 +137,13 @@ Caveats:
 - [UserVox API documentation](https://docs.uservox.ai/api-reference/introduction)
 - [UserVox](https://uservox.ai)
 
+## Support
+
+Questions, bug reports and API changes: support@uservox.ai
+
+- API reference: [docs.uservox.ai/api-reference/introduction](https://docs.uservox.ai/api-reference/introduction)
+- Package repository: [github.com/girnarai/n8n-nodes-uservox](https://github.com/girnarai/n8n-nodes-uservox)
+
 ## Version history
 
 ### 0.1.0
