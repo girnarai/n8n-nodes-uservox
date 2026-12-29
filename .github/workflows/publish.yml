@@ -19,6 +19,7 @@ jobs:
   publish:
     name: Publish to npm
     runs-on: ubuntu-latest
+    environment: NPM_TOKEN
 
     permissions:
       id-token: write
